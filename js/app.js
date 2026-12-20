@@ -438,9 +438,9 @@ function renderCertifications(certs) {
             <span>View Certificate</span>
           </a>
           ${cert.verifyUrl ? `
-            <a href="${escapeHTML(cert.verifyUrl)}" target="_blank" rel="noopener noreferrer" class="btn-cert-verify" title="Verify on Microsoft Learn Portal">
+            <a href="${escapeHTML(cert.verifyUrl)}" target="_blank" rel="noopener noreferrer" class="btn-cert-verify" title="${escapeHTML(cert.verifyLabel || 'Verify Official Credential')}">
               <i class="fa-solid fa-shield-halved"></i>
-              <span>Verify on MS Learn</span>
+              <span>${escapeHTML(cert.verifyLabel || 'Verify Credential')}</span>
             </a>
           ` : ''}
         </div>
